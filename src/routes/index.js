@@ -1,0 +1,42 @@
+import express from 'express';
+import authRoutes from './auth.routes.js';
+import productsRoutes from './products.routes.js';
+import cartRoutes from './cart.routes.js';
+import ordersRoutes from './orders.routes.js';
+import reviewsRoutes from './reviews.routes.js';
+import returnsRoutes from './returns.routes.js';
+import reportsRoutes from './reports.routes.js';
+import filesRoutes from './files.routes.js';
+import ocrRoutes from './ocr.routes.js';
+import otpRoutes from './otp.routes.js';
+import paymentsRoutes from './payments.routes.js';
+import adminRoutes from './admin.routes.js';
+import integrationRequestsRoutes from './integrationRequests.routes.js';
+import integrationsRoutes from './integrations.routes.js';
+import farmersRoutes from './farmers.routes.js';
+import suppliersRoutes from './suppliers.routes.js';
+import landRoutes from './land.routes.js';
+import agreementsRoutes from './agreements.routes.js';
+
+const router = express.Router();
+
+router.use('/auth', authRoutes);
+router.use('/products', productsRoutes);
+router.use('/cart', cartRoutes);
+router.use('/orders', ordersRoutes);
+router.use('/reviews', reviewsRoutes);
+router.use('/returns', returnsRoutes);
+router.use('/reports', reportsRoutes);
+router.use('/files', filesRoutes);
+router.use('/ocr', ocrRoutes);
+router.use('/otp', otpRoutes);
+router.use('/payments', paymentsRoutes);
+router.use('/admin', adminRoutes);
+router.use('/integration-requests', integrationRequestsRoutes);
+router.use('/integrations', integrationsRoutes);
+router.use('/farmers', farmersRoutes);
+router.use('/suppliers', suppliersRoutes);
+router.use('/land', landRoutes);
+router.use('/agreements', agreementsRoutes);
+
+export default router;
